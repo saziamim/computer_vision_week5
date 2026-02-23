@@ -1,0 +1,2 @@
+mode,timestamp_iso,total_time_sec,total_blinks,blink_rate_blinks_per_sec,ear_threshold,min_closed_frames,debounce_frames,camera_index,frames_captured
+doc,2026-02-23T13:31:15,73.666,6,0.081449,0.22,2,4,0,1194
