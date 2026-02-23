@@ -4,8 +4,8 @@
 
 This project measures and compares the average eye blinking rate under two different visual conditions:
 
-- 🎬 Watching a movie (1-minute video samples)
-- 📄 Reading a document (1-page samples)
+- Watching a movie (1-minute video samples)
+- Reading a document (1-page samples)
 
 The goal is to estimate blinking frequency (blinks per second) and analyze how cognitive load affects blink behavior.
 
@@ -21,11 +21,7 @@ This project uses:
 
 ### Eye Aspect Ratio (EAR)
 
-Blink detection is based on the Eye Aspect Ratio (EAR), computed using facial landmark distances around the eyes:
-
-\[
-EAR = \frac{vertical\ eye\ distances}{horizontal\ eye\ distance}
-\]
+Blink detection is based on the Eye Aspect Ratio (EAR), computed using facial landmark distances around the eyes.
 
 When eyes close during a blink, the vertical distance decreases significantly, causing the EAR value to drop below a threshold.
 
@@ -40,11 +36,11 @@ A blink is counted when:
 
 Two modes were implemented:
 
-### 🎬 Movie Mode
+### Movie Mode
 - Fixed duration (e.g., 60 seconds)
 - Automatically stops after duration
 
-### 📄 Document Mode
+### Document Mode
 - Runs while reading a page
 - Stops manually (press `q`)
 - Calculates blink rate based on actual reading time
